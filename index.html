@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume Service</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="./images/company-logo.png" alt="Company Logo">
+    </div>
+
+    <nav class="nav-links">
+      <a href="#">Home</a>
+      <a href="#">About Us</a>
+      <a href="#">Our Services</a>
+      <a href="#">Pricing</a>
+      <a href="#">FAQ</a>
+    </nav>
+
+    <button class="quote-btn">Get A Quote</button>
+
+    <!-- Hamburger Icon -->
+    <button class="menu-toggle">☰</button>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu">
+    <span class="close-btn"><img src="./images/company-logo.png" alt="company-logo">×</span>
+    <a href="#">Home</a>
+    <a href="#">About Us</a>
+    <a href="#">Our Services</a>
+    <a href="#">Pricing</a>
+    <a href="#">FAQ</a>
+    <button class="contact-btn">CONTACT US</button>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Your Resume <br>
+        <span class="highlight">Deserves A Yes</span> Let's 
+        <img src="./images/lines.png" alt="Decorative Image" class="decorative-image"> 
+        Make It Happen
+      </h1>
+      <p>
+        If Your Resume Isn’t Getting Responses, It’s Time For An Upgrade.
+        Get An ATS-Optimized Resume Crafted By HR Experts To Help You Land More Interviews.
+        Our Resumes Are Designed To Get Your Foot In The Door And Place Your Name At The Top Of The Shortlist.
+      </p>
+      <div class="buttons">
+        <button class="resume-btn">Resume Packages</button>
+        <button class="contact-btn">Contact Us</button>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <img src="./images/student.png" alt="Resume Hero" class="student-img">
+      <div class="frame-rating"><img src="./images/Frame 239 .png" alt="rating-frame"></div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features">
+    <h2 class="features-text">What You Get</h2>
+    <h3>You’re Not Just <span class="highlight">Another Applicant</span> And Your <br>Resume Shouldn’t Look Like One</h3>
+
+    <div class="feature-cards">
+      <div class="card">
+        <img src="./images/resume-fomat-image.png" alt="Resume Format">
+        <h4>A Resume Format That <br> Gets You Interviews</h4>
+        <p>Get a professionally written, keyword-optimized resume that lands in recruiter inboxes.</p>
+      </div>
+
+      <div class="card">
+        <img src="./images/cover-letter-image.png" alt="Cover Letter">
+        <h4>A Cover Letter Style That Stands Out Strong</h4>
+        <p>Stand out with a cover letter <br>that speaks directly to the role and reflects your strengths.</p>
+      </div>
+
+      <div class="card">
+        <img src="./images/linkdin-profile-image.png" alt="LinkedIn Profile">
+        <h4>A LinkedIn Profile That <br>Works For You</h4>
+        <p>Attract the right eyes, start conversations, and show up in recruiter searches.</p>
+      </div>
+
+      <div class="card">
+        <img src="./images/interview-image.png" alt="Interview Strategy">
+        <h4>An Interview Strategy That Builds Confidence</h4>
+        <p>Interview preparation with real HR professionals so you speak clearly and confidently.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Script for Mobile Menu -->
+  <script>
+    const menuToggle = document.querySelector('.menu-toggle');
+    const mobileMenu = document.querySelector('.mobile-menu');
+    const closeBtn = document.querySelector('.close-btn');
+
+    menuToggle.addEventListener('click', () => {
+      mobileMenu.classList.add('active');
+    });
+
+    closeBtn.addEventListener('click', () => {
+      mobileMenu.classList.remove('active');
+    });
+  </script>
+
+</body>
+</html>
+
